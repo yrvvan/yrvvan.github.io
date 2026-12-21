@@ -108,3 +108,8 @@ html{scroll-padding-top:145px}
 .section-heading,.toolkit>.section-heading{margin-bottom:26px}
 @media(min-width:1500px){.hero{padding-block:64px 52px}}
 @media(max-width:760px){.section{padding-block:36px}.hero{padding-block:32px 30px;gap:26px}.section-heading,.toolkit>.section-heading{margin-bottom:22px}}
+
+/* Compact sticky navigation. */
+.header{height:76px}
+html{scroll-padding-top:100px}
+@media(max-width:760px){.header{height:64px}html{scroll-padding-top:84px}}
