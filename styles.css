@@ -17,3 +17,24 @@
 @media(max-width:760px){.hero-portrait{max-width:420px;justify-self:center}.portrait-frame{border-top-left-radius:75px}.hero-portrait figcaption{padding-top:15px}.hero-portrait figcaption p{font-size:16px}}
 
 @media(min-width:761px){.hero-portrait figcaption p,.hero .location{line-height:22px}}
+
+/* Publications and recognition. */
+.beyond-section{padding-top:0}
+.beyond-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:start}
+.beyond-column-title{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:650;letter-spacing:-.5px;margin-bottom:22px}
+.beyond-column-title>span{font:600 11px var(--body);color:var(--garden);letter-spacing:1px}
+.publication{padding:22px 0;border-top:1px solid var(--line)}
+.beyond-meta{font-size:9px;letter-spacing:1.1px;line-height:1.8;color:var(--muted)}
+.publication h4,.recognition h4{font:650 19px/1.5 var(--heading);letter-spacing:-.45px;margin:8px 0 0}
+.publication h4 a{display:block;position:relative;padding-right:30px}
+.publication h4 a>span{position:absolute;right:0;top:0;color:var(--deep);font-size:22px;font-weight:400}
+.publication h4 a:hover{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+.publication>p:last-child{font-size:14px;line-height:1.8;color:var(--muted);margin-top:9px;max-width:490px}
+.recognition-list{padding:0 24px;background:var(--soft);border:1px solid var(--line);border-radius:10px}
+.recognition{display:flex;align-items:flex-start;gap:17px;padding:25px 0}
+.recognition+.recognition{border-top:1px solid #d5ddc9}
+.award-symbol{font-size:29px;line-height:1.3;color:var(--deep)}
+.recognition h4{font-size:18px;margin-top:5px}
+.recognition-note{color:var(--muted);font-size:13px;line-height:1.8;margin-top:20px;padding-left:3px}
+@media(max-width:1100px){.beyond-grid{gap:35px}}
+@media(max-width:760px){.beyond-grid{grid-template-columns:minmax(0,1fr);gap:30px}.beyond-column-title{font-size:20px;margin-bottom:18px}.publication{padding-block:20px}.publication h4{font-size:19px}.publication>p:last-child{font-size:15px}.beyond-meta{font-size:10px}.recognition-list{padding-inline:20px}.recognition h4{font-size:18px}.recognition-note{font-size:14px}}
